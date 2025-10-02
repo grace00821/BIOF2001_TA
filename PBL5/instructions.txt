@@ -1,0 +1,51 @@
+PBL5 dataset
+- TCGA dataset on breast invasive carcinoma
+- 1218 samples
+- 20530 genes
+- no labels
+- preprocessing method used: log base 2 trasnformation and mean-normalized per gene
+- metadata information:
+Sex : 1 == Female, 0 == Male
+Metastasis : 0 == M0 (Not spreaded), 1 == M1 (Spreaded), 2 == MX (cannot be measured)
+Tumor : 0 == T1 (small), 1 == T2, 2 == T3, 3 == T4 (very large), 4 == TX (cannot be measured)
+Cancer type : 0 == 'Breast Invasive Ductal Carcinoma'
+              1 == 'Breast Invasive Lobular Carcinoma'
+              2 == 'Adenoid Cystic Breast Cancer'
+              3 == 'Breast Mixed Ductal and Lobular Carcinoma'
+              4 == 'Invasive Breast Carcinoma'
+              5 == 'Breast Invasive Mixed Mucinous Carcinoma'
+              6 == 'Metaplastic Breast Cancer'
+              7 == 'Breast Invasive Carcinoma, NOS'
+              8 == 'Solid Papillary Carcinoma of the Breast'
+              9 == 'Breast'
+              10 == 'Basal Cell Carcinoma'
+              11 == 'Paget Disease of the Nipple'
+              12 == 'Malignant Phyllodes Tumor of the Breast'
+Disease Free Status : 1 == recurring/progressed, 0 == cured
+Survival Status : 1 == death, 0 == living
+Ethnicity Category : 0 == 'NOT HISPANIC OR LATINO'
+                     1 == 'HISPANIC OR LATINO'
+Race Category : 0 == 'BLACK OR AFRICAN AMERICAN'
+                1 == 'WHITE'
+                2 == 'ASIAN'
+                3 == 'AMERICAN INDIAN OR ALASKA NATIVE'
+
+
+Main point of PBL5
+- Learning how to use clustering
+    - Elbow method to find the optimum number of clusters
+    - Try different clustering methods (hierarchical clustering)
+- From clustering results, use PCA to find the genes associated with each cluster
+- Get hands on unsupervised learning
+
+Instructions for PBL
+0. Dataset is preprocessed already, no need further preprocessing
+1. Use elbow method to find the optimumber number of clusters
+2. Perform PCA on dataset
+3. Cluster the PCA transformed dataset
+4. Visualize the clustered dataset and identify the PC that contributes most to clustering
+5. Identify the genes that contribute most to the identified PCs (learned from last PBL)
+
+split before clustering (maybe not, let students know)
+*PCA does affect the clustering result for KMeans but very minimal
+*PCA before clustering is better, because we are focusing more on dimensionality reduction

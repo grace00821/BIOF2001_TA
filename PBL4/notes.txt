@@ -1,0 +1,4 @@
+PCA / lasso regression (students already tried tuning hyperparameter)
+- visualization
+- reducing dimensions/feature selection before model
+- comparison with and without feature selection/dimension reduction
